@@ -84,7 +84,12 @@ DISCOVER  →  DESIGN  →  BUILD  →  TEST  →  HAND OFF
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+<h3>⚖️ <a href="https://github.com/boytwigg/ai-legal-operations">AI Legal Operations</a></h3>
+<p>A solo law practice moved from scattered tools to one system of record. Covers the data migration, the automated client lifecycle, a court-form PDF pipeline, and an AI operations agent design.</p>
+<br>
+</td>
+<td width="50%" valign="top">
 <h3>👋🏾 <a href="https://github.com/boytwigg">Alex Malebranche</a></h3>
 <p>Meet the founder and see more work across AI products, operations design, automation, and implementation.</p>
 <br>
@@ -95,6 +100,7 @@ DISCOVER  →  DESIGN  →  BUILD  →  TEST  →  HAND OFF
 <p align="center">
   <a href="https://github.com/boytwigg/vc-agent-architecture"><img alt="Explore the architecture" src="https://img.shields.io/badge/EXPLORE_THE_ARCHITECTURE-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/boytwigg/Agentic-recruiter-platform"><img alt="Explore Recruiters Hub" src="https://img.shields.io/badge/EXPLORE_RECRUITERS_HUB-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/boytwigg/ai-legal-operations"><img alt="Explore AI Legal Operations" src="https://img.shields.io/badge/EXPLORE_AI_LEGAL_OPS-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ## What Clients Receive
