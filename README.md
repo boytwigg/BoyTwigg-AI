@@ -9,7 +9,7 @@
   <a href="https://www.boytwigg.ai"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-FFCC18?style=for-the-badge&logo=googlechrome&logoColor=111111"></a>
   <a href="mailto:me@boytwigg.ai"><img alt="Email" src="https://img.shields.io/badge/EMAIL-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/boytwigg"><img alt="Founder" src="https://img.shields.io/badge/MEET_THE_FOUNDER-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/boytwigg/vc-agent-architecture"><img alt="Selected work" src="https://img.shields.io/badge/SELECTED_WORK-5B4B8A?style=for-the-badge&logo=readme&logoColor=white"></a>
+  <a href="#selected-work"><img alt="Selected work" src="https://img.shields.io/badge/SELECTED_WORK-5B4B8A?style=for-the-badge&logo=readme&logoColor=white"></a>
 </p>
 
 ---
@@ -51,6 +51,7 @@ BoyTwigg AI replaces manual, disconnected processes with systems that hold toget
 | :---: | --- | --- |
 | 💼<br> | **Venture firms**<br> | Deal flow, portfolio, fund operations, and internal agent teams<br> |
 | 👤<br> | **Executives**<br> | Operations, communications, client work, and administrative systems<br> |
+| 🔎<br> | **Search and recruiting firms**<br> | Research, candidate evaluation, client deliverables, and pipeline visibility<br> |
 | 🏢<br> | **Small businesses**<br> | CRM design, workflow automation, data migration, and vendor selection<br> |
 | 🏟️<br> | **Athletic departments**<br> | Workshops on entrepreneurship, AI tools, and mental wellness<br> |
 
@@ -77,6 +78,13 @@ DISCOVER  →  DESIGN  →  BUILD  →  TEST  →  HAND OFF
 <br>
 </td>
 <td width="50%" valign="top">
+<h3>🔎 <a href="https://github.com/boytwigg/Agentic-recruiter-platform">Recruiters Hub</a></h3>
+<p>An AI operating layer for an executive search firm, built on Claude. Twelve recruiting workflows on one conversational hub, connected to the ATS, calendar, interview notes, and live research.</p>
+<br>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <h3>👋🏾 <a href="https://github.com/boytwigg">Alex Malebranche</a></h3>
 <p>Meet the founder and see more work across AI products, operations design, automation, and implementation.</p>
 <br>
@@ -86,6 +94,7 @@ DISCOVER  →  DESIGN  →  BUILD  →  TEST  →  HAND OFF
 
 <p align="center">
   <a href="https://github.com/boytwigg/vc-agent-architecture"><img alt="Explore the architecture" src="https://img.shields.io/badge/EXPLORE_THE_ARCHITECTURE-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/boytwigg/Agentic-recruiter-platform"><img alt="Explore Recruiters Hub" src="https://img.shields.io/badge/EXPLORE_RECRUITERS_HUB-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ## What Clients Receive
@@ -136,6 +145,7 @@ Tools we use to move an idea into a working system. The mix changes with the job
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white">
   <img alt="JSON" src="https://img.shields.io/badge/JSON-111111?style=for-the-badge&logo=json&logoColor=white">
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-191919?style=for-the-badge&logo=anthropic&logoColor=white">
 </p>
 
 ## About the Founder
