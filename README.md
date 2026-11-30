@@ -72,36 +72,25 @@ DISCOVER  →  DESIGN  →  BUILD  →  TEST  →  HAND OFF
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3>🚀 <a href="https://github.com/boytwigg/vc-agent-architecture">VC Agent Architecture</a></h3>
-<p>A public reference build for a 5-agent venture capital team. It covers roles, boundaries, handoffs, privacy considerations, and a phased rollout.</p>
-<br>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/boytwigg/vc-agent-architecture"><img src="assets/gallery/vc-agent-architecture.png" alt="VC Agent Architecture: five AI agents covering a venture firm's operations"></a>
+<br><b><a href="https://github.com/boytwigg/vc-agent-architecture">VC Agent Architecture</a></b>
+<br><sub>Five coordinated AI agents for a venture firm, with partners making every call.</sub>
 </td>
-<td width="50%" valign="top">
-<h3>🔎 <a href="https://github.com/boytwigg/Agentic-recruiter-platform">Recruiters Hub</a></h3>
-<p>An AI operating layer for an executive search firm, built on Claude. Twelve recruiting workflows on one conversational hub, connected to the ATS, calendar, interview notes, and live research.</p>
-<br>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/boytwigg/Agentic-recruiter-platform"><img src="assets/gallery/agentic-recruiter-platform.png" alt="Agentic Recruiter Platform: one conversation that runs an executive search desk"></a>
+<br><b><a href="https://github.com/boytwigg/Agentic-recruiter-platform">Agentic Recruiter Platform</a></b>
+<br><sub>Twelve recruiting workflows on Claude, connected to the firm's systems.</sub>
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>⚖️ <a href="https://github.com/boytwigg/ai-legal-operations">AI Legal Operations</a></h3>
-<p>A solo law practice moved from scattered tools to one system of record. Covers the data migration, the automated client lifecycle, a court-form PDF pipeline, and an AI operations agent design.</p>
-<br>
-</td>
-<td width="50%" valign="top">
-<h3>👋🏾 <a href="https://github.com/boytwigg">Alex Malebranche</a></h3>
-<p>Meet the founder and see more work across AI products, operations design, automation, and implementation.</p>
-<br>
+<td width="33%" align="center" valign="top">
+<a href="https://github.com/boytwigg/ai-legal-operations"><img src="assets/gallery/ai-legal-operations.png" alt="AI Legal Operations: a solo law practice rebuilt as one connected system"></a>
+<br><b><a href="https://github.com/boytwigg/ai-legal-operations">AI Legal Operations</a></b>
+<br><sub>A solo law practice rebuilt as one system, from first booking to closing.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/boytwigg/vc-agent-architecture"><img alt="Explore the architecture" src="https://img.shields.io/badge/EXPLORE_THE_ARCHITECTURE-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/boytwigg/Agentic-recruiter-platform"><img alt="Explore Recruiters Hub" src="https://img.shields.io/badge/EXPLORE_RECRUITERS_HUB-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://github.com/boytwigg/ai-legal-operations"><img alt="Explore AI Legal Operations" src="https://img.shields.io/badge/EXPLORE_AI_LEGAL_OPS-5B4B8A?style=for-the-badge&logo=github&logoColor=white"></a>
-</p>
+<p align="center">👋🏾 <a href="https://github.com/boytwigg"><b>Meet the founder</b></a> and see more work across AI products, operations design, and automation.</p>
 
 ## What Clients Receive
 
