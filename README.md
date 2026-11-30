@@ -78,8 +78,8 @@ DISCOVER  →  DESIGN  →  BUILD  →  TEST  →  HAND OFF
 <br><sub>Five coordinated AI agents for a venture firm, with partners making every call.</sub>
 </td>
 <td width="33%" align="center" valign="top">
-<a href="https://github.com/boytwigg/Agentic-recruiter-platform"><img src="assets/gallery/agentic-recruiter-platform.png" alt="Agentic Recruiter Platform: one conversation that runs an executive search desk"></a>
-<br><b><a href="https://github.com/boytwigg/Agentic-recruiter-platform">Agentic Recruiter Platform</a></b>
+<a href="https://github.com/boytwigg/Agentic-recruiter-platform"><img src="assets/gallery/agentic-recruiter-platform.png" alt="Agentic Recruiting Platform: one conversation that runs an executive search desk"></a>
+<br><b><a href="https://github.com/boytwigg/Agentic-recruiter-platform">Agentic Recruiting Platform</a></b>
 <br><sub>Twelve recruiting workflows on Claude, connected to the firm's systems.</sub>
 </td>
 <td width="33%" align="center" valign="top">
