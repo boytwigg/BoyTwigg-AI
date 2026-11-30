@@ -6,6 +6,7 @@
 <p align="center"><strong>AI systems, agent architecture, and operational automation for teams doing real work.</strong></p>
 
 <p align="center">
+  <a href="https://boytwigg.youcanbook.me/"><img alt="Book a call" src="https://img.shields.io/badge/BOOK_A_CALL-7CF2A4?style=for-the-badge&logo=googlecalendar&logoColor=111111"></a>
   <a href="https://www.boytwigg.ai"><img alt="Website" src="https://img.shields.io/badge/WEBSITE-FFCC18?style=for-the-badge&logo=googlechrome&logoColor=111111"></a>
   <a href="mailto:me@boytwigg.ai"><img alt="Email" src="https://img.shields.io/badge/EMAIL-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/boytwigg"><img alt="Founder" src="https://img.shields.io/badge/MEET_THE_FOUNDER-181717?style=for-the-badge&logo=github&logoColor=white"></a>
@@ -92,6 +93,12 @@ DISCOVER  →  DESIGN  →  BUILD  →  TEST  →  HAND OFF
 
 <p align="center">👋🏾 <a href="https://github.com/boytwigg"><b>Meet the founder</b></a> and see more work across AI products, operations design, and automation.</p>
 
+## Latest
+
+- **Nov 2026:** Published [Agentic Recruiting Platform](https://github.com/boytwigg/Agentic-recruiter-platform) and [AI Legal Operations](https://github.com/boytwigg/ai-legal-operations), each with a sample skill and automated evals.
+- **Nov 2026:** Refreshed every case study with a shared layout, cover images, and an automatic docs check.
+- **May 2026:** Published [VC Agent Architecture](https://github.com/boytwigg/vc-agent-architecture).
+
 ## What Clients Receive
 
 | | Deliverable |
@@ -152,6 +159,7 @@ Tools we use to move an idea into a working system. The mix changes with the job
 Have a process held together by spreadsheets, inboxes, and memory? Bring the messy version. We will start there.
 
 <p align="center">
+  <a href="https://boytwigg.youcanbook.me/"><img alt="Book a call with BoyTwigg AI" src="https://img.shields.io/badge/BOOK_A_CALL_WITH_BOYTWIGG_AI-7CF2A4?style=for-the-badge&logo=googlecalendar&logoColor=111111"></a>
   <a href="mailto:me@boytwigg.ai"><img alt="Email BoyTwigg AI" src="https://img.shields.io/badge/EMAIL_BOYTWIGG_AI-C5221F?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://www.boytwigg.ai"><img alt="Visit BoyTwigg AI" src="https://img.shields.io/badge/VISIT_BOYTWIGG.AI-FFCC18?style=for-the-badge&logo=googlechrome&logoColor=111111"></a>
 </p>
